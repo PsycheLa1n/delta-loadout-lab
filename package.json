@@ -1,0 +1,41 @@
+{
+  "name": "delta-loadout-lab",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "三角洲行动玩家打法画像与改枪方案生成器（非官方玩家工具）",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PsycheLa1n/delta-loadout-lab.git"
+  },
+  "homepage": "https://psychela1n.github.io/delta-loadout-lab/",
+  "bugs": {
+    "url": "https://github.com/PsycheLa1n/delta-loadout-lab/issues"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit --pretty false",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "verify": "npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
